@@ -11,3 +11,12 @@ Fonctionnalités :
 
 Le projet est géré avec Git et GitHub : chaque fichier est développé sur 
 sa propre branche puis intégré dans main par une Pull Request
+
+## Répartition du travail
+
+| Rôle | Branche | Fichier | Nom et prénoms |
+|------|---------|---------|----------------|
+| M1 · HTML | feature-html | index.html | Koffi Bosson Andreas Trésor |
+| M2 · CSS | feature-css | style.css | Koffi Bosson Andreas Trésor |
+| M3 · JavaScript | feature-js | script.js | Koffi Bosson Andreas Trésor | 
+| M4 · Intégration | feature-readme | README.md | Koffi Bosson Andreas Trésor | 
